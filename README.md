@@ -1,0 +1,1 @@
+The Office Management System is a web-based application built with Django that helps organizations efficiently manage employees, departments, and office operations. It provides a centralized dashboard for handling staff details, task assignments, attendance, and internal communication.
